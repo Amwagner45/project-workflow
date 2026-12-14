@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project planner</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">Project planner</a>
+    <nav aria-label="Sections"><a href="#roadmap">Roadmap</a><a href="#runs">Runs</a><a href="#decisions">Decisions</a></nav>
+    <button id="refresh" type="button">Refresh</button>
+  </header>
+  <main>
+    <p id="error" role="alert" hidden></p>
+    <section id="roadmap"><h1>Roadmap</h1><div id="phases"></div></section>
+    <section id="runs"><h2>Runs</h2><div id="timings"></div><div id="history"></div></section>
+    <section id="decisions"><h2>Decisions</h2><pre id="decision-log"></pre></section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "project-workflow",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "planner": "node planner/cli.mjs serve",
+    "plan:check": "node planner/cli.mjs check",
+    "test": "node --test"
+  }
+}
